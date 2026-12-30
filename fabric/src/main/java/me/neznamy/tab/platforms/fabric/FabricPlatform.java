@@ -7,6 +7,8 @@ import com.mojang.authlib.properties.PropertyMap;
 import com.mojang.logging.LogUtils;
 import lombok.NonNull;
 import lombok.SneakyThrows;
+import me.neznamy.tab.platforms.common.ModBossBar;
+import me.neznamy.tab.platforms.common.ModTabList;
 import me.neznamy.tab.platforms.fabric.hook.FabricTabExpansion;
 import me.neznamy.tab.platforms.fabric.hook.PlaceholderAPIHook;
 import me.neznamy.tab.shared.ProjectVariables;
@@ -221,13 +223,13 @@ public record FabricPlatform(MinecraftServer server) implements BackendPlatform 
     @Override
     @NotNull
     public BossBar createBossBar(@NotNull TabPlayer player) {
-        return new FabricBossBar((FabricTabPlayer) player);
+        return new ModBossBar(player);
     }
 
     @Override
     @NotNull
     public TabList createTabList(@NotNull TabPlayer player) {
-        return new FabricTabList((FabricTabPlayer) player);
+        return new ModTabList(player);
     }
 
     @Override

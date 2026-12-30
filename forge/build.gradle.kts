@@ -30,6 +30,7 @@ dependencies {
     minecraft("com.mojang:minecraft:${minecraftVersion}")
     forge("net.minecraftforge:forge:${forgeApiVersions[minecraftVersion]}")
     api(projects.shared)
+    api(projects.modCommon)
     compileOnly("net.luckperms:api:5.5")
 }
 

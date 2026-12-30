@@ -30,6 +30,7 @@ dependencies {
     minecraft("com.mojang:minecraft:${minecraftVersion}")
     neoForge("net.neoforged:neoforge:${neoforgeApiVersions[minecraftVersion]}")
     api(projects.shared)
+    api(projects.modCommon)
     compileOnly("net.luckperms:api:5.5")
 }
 

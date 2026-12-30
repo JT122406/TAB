@@ -29,6 +29,7 @@ val fabricApiVersions = mapOf(
 dependencies {
     minecraft("com.mojang:minecraft:${minecraftVersion}")
     api(projects.shared)
+    api(projects.modCommon)
     implementation("me.lucko:fabric-permissions-api:0.7.2")
     implementation("eu.pb4:placeholder-api:3.0.0+26.1")
     implementation("net.fabricmc:fabric-loader:0.20.1")
